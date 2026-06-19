@@ -27,6 +27,15 @@ dependencies {
 	testCompileOnly 'org.projectlombok:lombok'
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 	testAnnotationProcessor 'org.projectlombok:lombok'
+
+    // 1. Swagger (Springdoc OpenAPI)
+    implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:2.6.0'
+
+    // 2. 입력값 유효성 검증 (@Valid)
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
+
+    // 3. Security Crypto (아직 Security 전체를 적용하기 전이므로 암호화 모듈만 우선 활용)
+    implementation 'org.springframework.security:spring-security-crypto'
 }
 
 tasks.named('test') {
